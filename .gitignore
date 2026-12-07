@@ -1,0 +1,12 @@
+.venv*/
+.agents/
+.env
+.env.*
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.streamlit/
+**/data/MNIST/
+**/models/**/*.pth
+**/resultados/**/*.csv
+**/resultados/**/*.json
