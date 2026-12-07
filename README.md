@@ -1,4 +1,4 @@
-# Entrega de Teoría de Aprendizaje de Máquinas
+# Teoría de Máquinas
 
 Aplicación local en Streamlit para experimentar con reconocimiento de dígitos, regresión, pronóstico de series de tiempo y consulta de documentos técnicos.
 
